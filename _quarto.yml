@@ -7,13 +7,14 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: About Me
       - portfolio.qmd
       - resume.qmd
 
 format:
   html:
+    grid: 
+      body-width: 1100px
     theme: 
       - styles.scss
       - lux

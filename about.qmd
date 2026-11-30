@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "About Me"
 toc: true
 toc-title: "Contents"
 toc-location: right
@@ -13,7 +13,16 @@ Some text.
 
 ## Education
 
-More text.
+::: {#education style="background: #D1D9CE; padding:1em; border-radius:5px; margin-bottom: 1em"}
+**Professional Science Masters of Ecosystem Science and Sustainability**\
+*Concentration in Water Resources*\
+Colorado State University - 2027
+:::
+
+::: {style="background: #D1D9CE; padding:1em; border-radius:5px;"}
+**Bachelor of Science in Plant Biology**\
+Purdue University - 2024
+:::
 
 ## Skills
 

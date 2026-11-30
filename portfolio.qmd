@@ -1,16 +1,18 @@
 ---
-title: "Portfolio"
+title: "My Portfolio"
 toc: true
-toc-title: "Contents"
+toc-title: "Guide"
 toc-location: right
 ---
 
-## Projects
+A collection of works completed over the course of my graduate and professional career.
 
-Some text.
+## Land Use Hydrology
 
-## Mapping of blah
+## Environmental Data Science Applications
 
-## Policy Writing Samples
+## Outreach- When Blue is Green Project
+
+## Water Policy Analysis and Research 
 
 More text.

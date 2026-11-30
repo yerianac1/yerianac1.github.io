@@ -1,16 +1,72 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "My Portfolio",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "A collection of works completed over the course of my graduate and professional career."
+  },
+  {
+    "objectID": "portfolio.html#land-use-hydrology",
+    "href": "portfolio.html#land-use-hydrology",
+    "title": "My Portfolio",
+    "section": "Land Use Hydrology",
+    "text": "Land Use Hydrology"
+  },
+  {
+    "objectID": "portfolio.html#environmental-data-science-applications",
+    "href": "portfolio.html#environmental-data-science-applications",
+    "title": "My Portfolio",
+    "section": "Environmental Data Science Applications",
+    "text": "Environmental Data Science Applications"
+  },
+  {
+    "objectID": "portfolio.html#outreach--when-blue-is-green-project",
+    "href": "portfolio.html#outreach--when-blue-is-green-project",
+    "title": "My Portfolio",
+    "section": "Outreach- When Blue is Green Project",
+    "text": "Outreach- When Blue is Green Project"
+  },
+  {
+    "objectID": "portfolio.html#water-policy-analysis-and-research",
+    "href": "portfolio.html#water-policy-analysis-and-research",
+    "title": "My Portfolio",
+    "section": "Water Policy Analysis and Research",
+    "text": "Water Policy Analysis and Research\nMore text."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Anna Catherine Yerian",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Nice to meet you \nMy name is Anna Catherine Yerian, and I am a graduate student at Colorado State University studying water resources."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a student, blah….."
+  },
+  {
+    "objectID": "about.html#professional-background",
+    "href": "about.html#professional-background",
+    "title": "About Me",
+    "section": "Professional Background",
+    "text": "Professional Background\nSome text."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nProfessional Science Masters of Ecosystem Science and Sustainability\nConcentration in Water Resources\nColorado State University - 2027\n\n\nBachelor of Science in Plant Biology\nPurdue University - 2024"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Me",
+    "section": "Skills",
+    "text": "Skills\n\n3\n\n[1] 3"
   }
 ]
