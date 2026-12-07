@@ -17,10 +17,10 @@ A collection of works completed during my professional career and graduate cours
 ```
 
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
-## "BiG Snippets" - When Blue is Green Project Educational Video Series
+## "BiG Snippets" - When Blue is Green Project Video Series
 :::
 
-For the When Blue Is Green (BiG) project, I created a five-part educational video series that presents our research in an accessible and engaging format for teachers, students, and anyone interested in learning more. The series covers blue-food production systems and their global value, aquaponic systems, the incorporation of algae to improve aquaponic profitability, biological filtration in aquaponics, and eutrophication—including how the BiG project is working to reduce it.
+For the When Blue Is Green (BiG) project, I created a five-part educational video series ("BiG Snippets") that presents our research in an accessible and engaging format for teachers, students, and anyone interested in learning more. The series covers blue-food production systems and their global value, aquaponic systems, the incorporation of algae to improve aquaponic profitability, biological filtration in aquaponics, and eutrophication—including how the BiG project is working to reduce it.
 
 Click a video to watch on Youtube!
 
@@ -87,6 +87,8 @@ The 2023 Supreme Court decision in Sackett v. Environmental Protection Agency na
 :::
 
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
-## Map of Wildfire Incidents and Approximate Burn Span in Utah, 2026
+## 2026 Utah Wildfire Incidents and Approximate Burn Span
 :::
+This map was created to showcase the Utah 2026 wildfire season and potentially be used for water quality assessments in affected watersheds. 
+
 ![](acy_map_challenge-1.jpg){width=70% fig-align="left"}

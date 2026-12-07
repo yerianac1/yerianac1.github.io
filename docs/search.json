@@ -4,7 +4,7 @@
     "href": "portfolio.html",
     "title": "My Portfolio",
     "section": "",
-    "text": "A collection of works completed during my professional career and graduate coursework.\nFor the When Blue Is Green (BiG) project, I created a five-part educational video series that presents our research in an accessible and engaging format for teachers, students, and anyone interested in learning more. The series covers blue-food production systems and their global value, aquaponic systems, the incorporation of algae to improve aquaponic profitability, biological filtration in aquaponics, and eutrophication—including how the BiG project is working to reduce it.\nClick a video to watch on Youtube!"
+    "text": "A collection of works completed during my professional career and graduate coursework.\nFor the When Blue Is Green (BiG) project, I created a five-part educational video series (“BiG Snippets”) that presents our research in an accessible and engaging format for teachers, students, and anyone interested in learning more. The series covers blue-food production systems and their global value, aquaponic systems, the incorporation of algae to improve aquaponic profitability, biological filtration in aquaponics, and eutrophication—including how the BiG project is working to reduce it.\nClick a video to watch on Youtube!\nThis map was created to showcase the Utah 2026 wildfire season and potentially be used for water quality assessments in affected watersheds."
   },
   {
     "objectID": "portfolio.html#snake-river-watershed-assessment",
@@ -14,11 +14,11 @@
     "text": "Snake River Watershed Assessment"
   },
   {
-    "objectID": "portfolio.html#big-snippets---when-blue-is-green-project-educational-video-series",
-    "href": "portfolio.html#big-snippets---when-blue-is-green-project-educational-video-series",
+    "objectID": "portfolio.html#big-snippets---when-blue-is-green-project-video-series",
+    "href": "portfolio.html#big-snippets---when-blue-is-green-project-video-series",
     "title": "My Portfolio",
-    "section": "“BiG Snippets” - When Blue is Green Project Educational Video Series",
-    "text": "“BiG Snippets” - When Blue is Green Project Educational Video Series"
+    "section": "“BiG Snippets” - When Blue is Green Project Video Series",
+    "text": "“BiG Snippets” - When Blue is Green Project Video Series"
   },
   {
     "objectID": "portfolio.html#analysis-of-south-carolina-wetland-protections-policy-in-the-post-sackett-vs.-environmental-protection-agency-era",
@@ -28,11 +28,11 @@
     "text": "Analysis of South Carolina Wetland Protections Policy in the Post-Sackett vs. Environmental Protection Agency Era"
   },
   {
-    "objectID": "portfolio.html#map-of-wildfire-incidents-and-approximate-burn-span-in-utah-2026",
-    "href": "portfolio.html#map-of-wildfire-incidents-and-approximate-burn-span-in-utah-2026",
+    "objectID": "portfolio.html#utah-wildfire-incidents-and-approximate-burn-span",
+    "href": "portfolio.html#utah-wildfire-incidents-and-approximate-burn-span",
     "title": "My Portfolio",
-    "section": "Map of Wildfire Incidents and Approximate Burn Span in Utah, 2026",
-    "text": "Map of Wildfire Incidents and Approximate Burn Span in Utah, 2026"
+    "section": "2026 Utah Wildfire Incidents and Approximate Burn Span",
+    "text": "2026 Utah Wildfire Incidents and Approximate Burn Span"
   },
   {
     "objectID": "index.html",
