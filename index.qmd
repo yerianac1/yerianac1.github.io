@@ -48,7 +48,7 @@ Quarto\
 Shiny
 :::
 
-::: {style="background: #D1D9CE; width: 300px; border: 1px solid #000; padding: 1em;"}
+::: {style="background: #D1D9CE; width: 400px; border: 1px solid #000; padding: 1em;"}
 [Methods]{.underline}\
 Data Management & Visualization\
 Spatial Analysis\
