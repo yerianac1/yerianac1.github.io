@@ -1,7 +1,7 @@
 ---
 title: "My Portfolio"
 toc: true
-toc-title: "Contents"
+toc-title: "Projects"
 toc-location: right
 ---
 
