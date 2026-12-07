@@ -4,42 +4,56 @@
     "href": "portfolio.html",
     "title": "My Portfolio",
     "section": "",
-    "text": "A collection of works completed over the course of my graduate and professional career."
+    "text": "A collection of works completed during my professional career and graduate coursework.\nFor the When Blue Is Green (BiG) project, I created a five-part educational video series that presents our research in an accessible and engaging format for teachers, students, and anyone interested in learning more. The series covers blue-food production systems and their global value, aquaponic systems, the incorporation of algae to improve aquaponic profitability, biological filtration in aquaponics, and eutrophication—including how the BiG project is working to reduce it.\nClick a video to watch on Youtube!"
   },
   {
-    "objectID": "portfolio.html#land-use-hydrology",
-    "href": "portfolio.html#land-use-hydrology",
+    "objectID": "portfolio.html#snake-river-watershed-assessment",
+    "href": "portfolio.html#snake-river-watershed-assessment",
     "title": "My Portfolio",
-    "section": "Land Use Hydrology",
-    "text": "Land Use Hydrology"
+    "section": "Snake River Watershed Assessment",
+    "text": "Snake River Watershed Assessment"
   },
   {
-    "objectID": "portfolio.html#environmental-data-science-applications",
-    "href": "portfolio.html#environmental-data-science-applications",
+    "objectID": "portfolio.html#map-of-wildfire-incidents-and-approximate-burn-span-of-utah",
+    "href": "portfolio.html#map-of-wildfire-incidents-and-approximate-burn-span-of-utah",
     "title": "My Portfolio",
-    "section": "Environmental Data Science Applications",
-    "text": "Environmental Data Science Applications"
+    "section": "Map of Wildfire Incidents and Approximate Burn Span of Utah",
+    "text": "Map of Wildfire Incidents and Approximate Burn Span of Utah"
   },
   {
-    "objectID": "portfolio.html#outreach--when-blue-is-green-project",
-    "href": "portfolio.html#outreach--when-blue-is-green-project",
+    "objectID": "portfolio.html#big-snippets---when-blue-is-green-project-educational-video-series",
+    "href": "portfolio.html#big-snippets---when-blue-is-green-project-educational-video-series",
     "title": "My Portfolio",
-    "section": "Outreach- When Blue is Green Project",
-    "text": "Outreach- When Blue is Green Project"
+    "section": "“BiG Snippets” - When Blue is Green Project Educational Video Series",
+    "text": "“BiG Snippets” - When Blue is Green Project Educational Video Series"
   },
   {
-    "objectID": "portfolio.html#water-policy-analysis-and-research",
-    "href": "portfolio.html#water-policy-analysis-and-research",
+    "objectID": "portfolio.html#analysis-of-south-carolina-wetland-protections-policy-in-the-post-sackett-vs.-environmental-protection-agency-era",
+    "href": "portfolio.html#analysis-of-south-carolina-wetland-protections-policy-in-the-post-sackett-vs.-environmental-protection-agency-era",
     "title": "My Portfolio",
-    "section": "Water Policy Analysis and Research",
-    "text": "Water Policy Analysis and Research\nMore text."
+    "section": "Analysis of South Carolina Wetland Protections Policy in the Post-Sackett vs. Environmental Protection Agency Era",
+    "text": "Analysis of South Carolina Wetland Protections Policy in the Post-Sackett vs. Environmental Protection Agency Era"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Anna Catherine Yerian",
     "section": "",
-    "text": "Nice to meet you \nMy name is Anna Catherine Yerian, and I am a graduate student at Colorado State University studying water resources."
+    "text": "Nice to meet you\nMy name is Anna Catherine Yerian, and I am a graduate student at Colorado State University studying water resources. I also serve as the Research Project Manager for the USDA NIFA When Blue Is Green project, which is developing a zero-waste aquaponics system to expand seafood availability across the Midwest. With water conservation at the heart of this work, I am pursuing a Professional Science Master’s degree to deepen my technical expertise while pairing it with my science communication skills to become a dedicated steward of our water resources. I enjoy transforming complex hydrologic data into clear, actionable insights that connect scientific research with policy and support sustainable water management."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Anna Catherine Yerian",
+    "section": "Education",
+    "text": "Education\n\nProfessional Science Masters of Ecosystem Science and Sustainability\nConcentration in Water Resources\nColorado State University | Anticipated Graduation: December 2027\n\n\nBachelor of Science in Plant Biology\nPurdue University | 2019 - 2024"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Anna Catherine Yerian",
+    "section": "Skills",
+    "text": "Skills\n\n\nTools\nR\nArcGis\nCascade\nGit\nQuarto\nShiny\n\n\nMethods\nData Management & Visualization\nSpatial Analysis\nScientific Communication & Extension\nStakeholder Engagement\nExecutive Reporting"
   },
   {
     "objectID": "about.html",

@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs
+  resources: 
+    - "Snake_River_Watershed_Assessment.html"
+    - "Yerian_Writing_Assignment_1_FINAL.pdf"
+    - "Yerian_Resume_main.pdf"
 
 website:
   title: ""

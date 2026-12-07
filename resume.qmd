@@ -1,3 +1,13 @@
 ---
 title: "Resume"
 ---
+
+```{=html}
+<iframe
+  src="Yerian_Resume_main.pdf"
+  width="100%"
+  height="800px"
+  style="border: 1px solid #ccc;">
+</iframe>
+```
+
