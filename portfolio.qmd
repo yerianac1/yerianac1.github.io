@@ -17,11 +17,6 @@ A collection of works completed during my professional career and graduate cours
 ```
 
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
-## Map of Wildfire Incidents and Approximate Burn Span of Utah
-:::
-![](acy_map_challenge-1.jpg){width=70% fig-align="left"}
-
-::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
 ## "BiG Snippets" - When Blue is Green Project Educational Video Series
 :::
 
@@ -90,3 +85,8 @@ The 2023 Supreme Court decision in Sackett v. Environmental Protection Agency na
   Read the full paper here!
 </a>
 :::
+
+::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
+## Map of Wildfire Incidents and Approximate Burn Span in Utah, 2026
+:::
+![](acy_map_challenge-1.jpg){width=70% fig-align="left"}
