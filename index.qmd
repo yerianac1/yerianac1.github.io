@@ -19,7 +19,7 @@ about:
 
 **Nice to meet you** {{< fa face-smile title="A smiling face" >}}
 
-My name is Anna Catherine Yerian, and I am a graduate student at Colorado State University studying water resources. I also serve as the Research Project Manager for the USDA NIFA When Blue Is Green project, which is developing a zero-waste aquaponics system to expand seafood availability across the Midwest. With water conservation at the heart of this work, I am pursuing a Professional Science Master’s degree to deepen my technical expertise while pairing it with my science communication skills to become a dedicated steward of our water resources. I enjoy transforming complex hydrologic data into clear, actionable insights that connect scientific research with policy and support sustainable water management. 
+My name is Anna Catherine Yerian, and I am a graduate student at Colorado State University studying water resources. I also serve as the Research Project Manager for the USDA NIFA When Blue Is Green project, which is developing a zero-waste aquaponics system to expand seafood availability across the Midwest. With water conservation at the heart of this work, I am pursuing a Professional Science Master’s degree to deepen my technical expertise in hydrology while pairing it with my science communication skills to become a dedicated steward of our water resources. I enjoy transforming complex hydrologic data into clear, actionable insights that connect scientific research with policy and support sustainable water management. 
 
 ## Education
 
