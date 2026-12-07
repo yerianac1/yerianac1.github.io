@@ -5,7 +5,6 @@ toc-title: "Projects"
 toc-location: right
 ---
 
-
 A collection of works completed during my professional career and graduate coursework.
 
 ::: {style="background:#D1D9CE; padding:1em; border:1px solid #000; width:fit-content; max-width:100%;"}
@@ -24,52 +23,29 @@ For the When Blue Is Green (BiG) project, I created a five-part educational vide
 
 Click a video to watch on Youtube!
 
+::: {style="display: flex; gap: 20px; align-items: flex-start;"}
+<a href="https://youtu.be/_uBI4G--oDs"
+     target="_blank"
+     rel="noopener noreferrer"> <img src="vid_1_cover.png" alt="Chapter 1 - Blue Foods, Big World" width="300"/> </a>
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
-  <a href="https://youtu.be/_uBI4G--oDs"
+<a href="https://youtu.be/V9YGlagKldY?si=ih9DOOve8G5nKRPi"
      target="_blank"
-     rel="noopener noreferrer">
-    <img src="vid_1_cover.png"
-         alt="Chapter 1 - Blue Foods, Big World"
-         width="300">
-  </a>
-  
-  <a href="https://youtu.be/V9YGlagKldY?si=ih9DOOve8G5nKRPi"
-     target="_blank"
-     rel="noopener noreferrer">
-    <img src="vid_2_cover.png"
-         alt="Chapter 1 - Blue Foods, Big World"
-         width="300">
-  </a>  
-  
-   <a href="https://youtu.be/BYAhGu3VUhA"
-     target="_blank"
-     rel="noopener noreferrer">
-    <img src="vid_3_cover.png"
-         alt="Chapter 1 - Blue Foods, Big World"
-         width="300">
-  </a>
-  
-</div>
+     rel="noopener noreferrer"> <img src="vid_2_cover.png" alt="Chapter 1 - Blue Foods, Big World" width="300"/> </a>
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
-  <a href="https://youtu.be/0uv4phSQxKY"
+<a href="https://youtu.be/BYAhGu3VUhA"
      target="_blank"
-     rel="noopener noreferrer">
-    <img src="vid_4_cover.png"
-         alt="Chapter 1 - Blue Foods, Big World"
-         width="300">
-  </a>
-  
-  <a href="https://youtu.be/WUckvBF45eM"
-     target="_blank"
-     rel="noopener noreferrer">
-    <img src="vid_5_cover.png"
-         alt="Chapter 1 - Blue Foods, Big World"
-         width="300">
-  </a>
+     rel="noopener noreferrer"> <img src="vid_3_cover.png" alt="Chapter 1 - Blue Foods, Big World" width="300"/> </a>
+:::
 
-</div>
+::: {style="display: flex; gap: 20px; align-items: flex-start;"}
+<a href="https://youtu.be/0uv4phSQxKY"
+     target="_blank"
+     rel="noopener noreferrer"> <img src="vid_4_cover.png" alt="Chapter 1 - Blue Foods, Big World" width="300"/> </a>
+
+<a href="https://youtu.be/WUckvBF45eM"
+     target="_blank"
+     rel="noopener noreferrer"> <img src="vid_5_cover.png" alt="Chapter 1 - Blue Foods, Big World" width="300"/> </a>
+:::
 
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
 ## Analysis of South Carolina Wetland Protections Policy in the Post-Sackett vs. Environmental Protection Agency Era
@@ -81,14 +57,13 @@ The 2023 Supreme Court decision in Sackett v. Environmental Protection Agency na
 <a
   href="Yerian_Writing_Assignment_1_FINAL.pdf"
   target="_blank"
-  rel="noopener noreferrer">
-  Read the full paper here!
-</a>
+  rel="noopener noreferrer"> Read the full paper here! </a>
 :::
 
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
 ## 2026 Utah Wildfire Incidents and Approximate Burn Span
 :::
-This map was created to showcase the Utah 2026 wildfire season and potentially be used for water quality assessments in affected watersheds. 
 
-![](acy_map_challenge-1.jpg){width=70% fig-align="left"}
+This map was created to showcase the Utah 2026 wildfire season and potentially be used for water quality assessments in affected watersheds.
+
+![](acy_map_challenge-1.jpg){width="70%" fig-align="left"}
