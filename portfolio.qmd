@@ -60,6 +60,7 @@ The 2023 Supreme Court decision in Sackett v. Environmental Protection Agency na
   rel="noopener noreferrer"> Read the full paper here! </a>
 :::
 
+
 ::: {style="background:#D1D9CE; padding:0.5em 0.75em; border:1px solid #000; width:fit-content; max-width:100%;"}
 ## 2026 Utah Wildfire Incidents and Approximate Burn Span
 :::
